@@ -6,6 +6,8 @@ Theme 1 concentrates on implementing _Load Balancing_ among multiple Laravel Por
 
 [[images/Theme1.jpg]]
 
+_Note: Image from [Source](http://courses.airavata.org/slides/CS649-Spring17-Projects-Overview.pdf)
+
 **Some Objectives** ([see here](http://courses.airavata.org/projects.html))
 - Load balance a Laravel Portal.
 - Fail Over to other regions in Amazon.
