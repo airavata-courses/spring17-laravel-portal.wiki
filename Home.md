@@ -1,5 +1,7 @@
 # Project Theme 1: Load Balancing a Portal Server
 
+__Welcome to the Wiki of the **Laravel Portal**__
+
 ## Some Objectives ([see here](http://courses.airavata.org/projects.html))
 - Load balance a Laravel Portal.
 - Fail Over to other regions in Amazon.
