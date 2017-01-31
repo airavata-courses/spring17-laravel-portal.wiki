@@ -1,1 +1,1 @@
-Laravel is a PHP web framework used for the development of web applications following the MVC or model–view–controller architectural pattern. 
+Laravel is an open source PHP web framework used for the development of web applications following the MVC or model–view–controller architectural pattern. 
