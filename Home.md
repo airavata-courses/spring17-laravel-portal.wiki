@@ -2,7 +2,7 @@
 
 _Welcome to the Wiki of the **Laravel Portal**_
 
-Theme 1 concentrates on implementing _Load Balancing_ among multiple Laravel Portals across Amazon spot instances. We have used _HAProxy_ to provide a high availability load balancer and proxy server that spreads requests across multiple servers. _Memcached_ is used as a distributed memory caching system to manage sessions and secure the system. The version control mechanism used is _Git_ and we have made the portal easily deployable with the use of _Continuous Integration_ and _Continuous deployment_.
+Theme 1 concentrates on implementing _Load Balancing_ among multiple Laravel Portals across Amazon spot instances. We have used _HAProxy_ to provide a high availability load balancer and proxy server that spreads requests across multiple servers. _Memcached_ is used as a distributed memory caching system to manage sessions and secure the system. The version control mechanism used is _Git_ and we have made the portal easily deployable by implementing _Continuous Integration_ and _Continuous deployment_.
 
 **Some Objectives** ([see here](http://courses.airavata.org/projects.html))
 - Load balance a Laravel Portal.
