@@ -13,6 +13,7 @@ Theme 1 concentrates on implementing _Load Balancing_ among multiple Laravel Por
 - Facilitate micro-feature releases
 
 **How to update one common blog** ([see here] (http://courses.airavata.org/slides/CS649Spring2017-SubmittingProject1.pdf))
+
 Blog Section 1: <your: username> Report (under a username)
 
 Blog Section 2:	Point to a Wiki Entry for <Your> Code Submission
