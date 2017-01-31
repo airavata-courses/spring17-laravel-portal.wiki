@@ -16,4 +16,4 @@ _We have configured Continuous Integration and Continuous Deployment in our proj
 * The artifacts (zip file) containing the files and folders will be uploaded to the S3 bucket and deployed on to the EC2 instance.
 * The three Laravel Portals will now run as containers on each of the spot instances from different regions.
 
-_P.S. - The installation scripts are self explanatory with comments._
+_Note - The installation scripts are self explanatory with comments._
