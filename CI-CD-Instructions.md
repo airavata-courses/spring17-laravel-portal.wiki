@@ -1,4 +1,4 @@
-_We have configured Continuous Integration and Continuous Deployment to our project._
+_We have configured Continuous Integration and Continuous Deployment in our project._
 
 **Continuous Integration (CI)** is a development practice that requires developers to integrate code into a shared repository several times a day. Each check-in is then verified by an automated build, allowing teams to detect problems early.
 **Continuous Deployment (CD)** is an extension of continuous integration, aiming at minimizing lead time, the time elapsed between development writing one new line of code and this new code being used by live users, in production.
