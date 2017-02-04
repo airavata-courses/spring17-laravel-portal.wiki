@@ -1,4 +1,14 @@
 
+Problem Statement: 
+We need a way a provide High Availability of the UI Portal through Load balancing and Service Discovery mechanism.  
+    
+Possible Solutions:  
+
+Feature | Options
+------- | -------
+Load Balancing | [HAProxy](http://www.haproxy.org/), [NGINX](http://nginx.org/en/docs/http/load_balancing.html), [LVS](http://www.linuxvirtualserver.org/)
+Service Discovery | Hashicorp Consul, Apache ZooKeeper
+  
 **Loadbalancing**  
 For Load Balancing Purpose the choice of standard tool like HAProxy is taken into consideration. HAProxy or High Availability Proxy is an open source software TCP/HTTP Load Balancer and proxying solution. It is used to improve the performance and reliability of a server environment by distributing the workload across multiple servers.  
   
