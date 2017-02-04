@@ -24,4 +24,13 @@ HAProxy supports loadbalancing as per the configuration in its HAProxy.cfg file.
   
 # Conclusion:  
 We have experimented and evaluated that HAProxy + Consul + consul-template + Registrator provides a feasible and simple solution to Dynamic loadbalancing with service discovery. We are evaluating further options by trying out other recipes and comparing their results with the above solution
-![HA/LB System Architecture](https://github.com/Ameya05/ameya05.github.io/blob/master/Architecture.JPG)
+![HA/LB System Architecture](https://github.com/Ameya05/ameya05.github.io/blob/master/Architecture.JPG)  
+  
+# Associated Github issues  
+- https://github.com/airavata-courses/spring17-laravel-portal/issues/1  
+- https://github.com/airavata-courses/spring17-laravel-portal/issues/3  
+- https://github.com/airavata-courses/spring17-laravel-portal/issues/4  
+- https://github.com/airavata-courses/spring17-laravel-portal/issues/7  
+
+# Associated Discussions  
+- https://lists.apache.org/thread.html/9920eb158bbcf8285472a1b86c689d3d0797d44cba9c3ec0021ad1b5@%3Cdev.airavata.apache.org%3E
