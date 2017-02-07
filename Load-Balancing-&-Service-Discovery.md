@@ -11,7 +11,7 @@ Service Discovery | Hashicorp Consul, Apache ZooKeeper
 
 # Solution Evaluations:  
 ## Loadbalancing  
-For Load Balancing Purpose the choice of standard tool like HAProxy is taken into consideration. HAProxy or High Availability Proxy is an open source software TCP/HTTP Load Balancer and proxying solution. It is used to improve the performance and reliability of a server environment by distributing the workload across multiple servers.  
+For Load Balancing purpose the choice of standard tool like HAProxy is taken into consideration. HAProxy or High Availability Proxy is an open source software TCP/HTTP Load Balancer and proxying solution. It is used to improve the performance and reliability of a server environment by distributing the workload across multiple servers. It provides extensive configuration capabilities since it acts on level 7 of OSI layer and thus can perform routing based on packet headers.
   
 ## Registry  
 For building Service Discovery capabilities, we considered using either [Hashicorp Consul.io](https://www.consul.io/) or [Apache Zookeeper](https://zookeeper.apache.org/) as a Registry. We have had previous experience with using Zookeeper and it provides a plethora of capabilities. Both Consul and Zookeeper can be used for service discovery but Consul is much easier to integrate since it has the basic Service discovery fragment included in it, while with Zookeeper one would have to rather write their own Service Discovery implementation. This can be considered if there is a need for a customized service discovery mechanism in the application. Further differentiation is briefly explained [over here](https://www.consul.io/intro/vs/zookeeper.html).  
