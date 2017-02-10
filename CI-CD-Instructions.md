@@ -33,7 +33,7 @@ Depending on where the code repository is hosted we can make the following choic
 
 ###Travis CI vs Jenkins:
 
-Setting up CI for a project:
+**Setting up CI for a project**:
 
 Travis: Very easy to setup with a Github account.
 - Login to Github 
@@ -45,19 +45,19 @@ Jenkins:
 - Create web hooks 
 - Configurations on each job (takes time compare to Travis)
 
-Re-run the builds:
+**Re-run the builds**:
 
 Travis: Every push made on the Github repository triggers a build.
 
 Jenkins: Provide phrase text in PR/commit description like "reverify jenkins".
 
-Controlling environment:
+**Controlling environment**:
 
 Travis: Travis provides hosted environment. It installs required softwares for every build is a time consuming process.
 
 Jenkins: It's a onetime setup. It installs all the required softwares in node/slave machine and perform all the tests on pre-installed environment.
 
-Build Logs:
+**Build Logs**:
 
 Travis: Supports build logs to place in Amazon S3.
 
