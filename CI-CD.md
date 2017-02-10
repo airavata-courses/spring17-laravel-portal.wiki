@@ -7,20 +7,21 @@
 # Problem Statement: 
 We need to make the code easily deploy able by having a build and make it IDE and developer friendly.   
     
-# Possible CI Solutions:  
+# Possible Solutions:  
+## CI Solutions
 
 Feature | Source
 ------- | -------
 Travis-CI | [travis-ci.org](https://travis-ci.org)
 Jenkins | [jenkins.io](https://jenkins.io)
 
-# Possible CD Solutions: 
+## CD Solutions: 
 
 Feature | Source
 ------- | -------
 Amazon AWS | [aws.amazon.com](https://aws.amazon.com)
 
-# Possible Application Containerization Solutions:
+## Containerization Solutions:
 
 Feature | Source
 ------- | -------
