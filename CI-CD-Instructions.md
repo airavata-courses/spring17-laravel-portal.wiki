@@ -63,12 +63,9 @@ Travis: Supports build logs to place in Amazon S3.
 
 Jenkins: Easy to setup with build artifacts plugin.
 
-Since Apache Airavata is an Open Source project and we are deploying the builds on Amazon S3 using repositories on Github, Travis CI seems like a better option.
-
 ## Continuous Deployment
 **Amazon AWS**:
 AWS provides a low-cost, scalable and highly reliable infrastructure platform in the cloud. AWS services include:
-
 - Simple Storage Service – This covers archiving of application programs and data and online backup. The service is low cost, high speed and scalable.
 - CloudDrive – This lets users utilize web connected devices to access and upload photos, music, documents and videos. They can also use their devices to stream music.
 - RedShift – The service is designed for analytic workloads connecting with business intelligence tools and standard SQL based clients. It is a data warehouse service that handles petabyte-scale data.
@@ -77,8 +74,18 @@ AWS provides a low-cost, scalable and highly reliable infrastructure platform in
 - Dynamo Database – is a NoSQL database which is fully managed and known for its scalability and low latencies.
 - ElastiCache – is protocol-compliant with Memcached, which alleviates database load by speeding up dynamic web applications. Memcached is an open source and high performing distributed memory object caching system. ElastiCache is a fully managed caching service.
 - Elastic Compute Cloud – can be used as an unlimited number of virtual machines and lets business subscribers run app programs.
+
+Advantages of AWS:
+- Security – It is a durable and secure technology platform. To ensure the safety and integrity of your data, Amazon’s data centers and services have several layers of physical and operational security. AWS conducts regular audits to ensure its infrastructural security.  It ensures the availability, integrity and confidentiality of your data and provides ‘end to end’ privacy and ‘end to end’ security.
+- Cost-effectiveness – AWS provides low and ‘pay as you go’ pricing. You consume only as much storage or computing power as required. You can terminate your relationship with AWS whenever you want to, scale down or scale up as required and have a fully self-service experience online.
+- Flexibility and Openness – You can select the services (one or more) you want to use and also select how to use them. You can use the programming languages, architectures, operating systems and databases you are familiar with. It is cost-effective and easy to migrate legacy apps to the cloud. You don’t have to rewrite apps and can utilize advanced capabilities of computing to move legacy apps to AWS cloud.
+- Elasticity and Agility – In the context of AWS, the ability to scale computing resources downwards or upwards without difficulty and with very little friction is known as elasticity. It helps to not provision resources upfront for projects with short lifetimes or variable consumption rates.
   
 # Conclusion:  
+We are going ahead with the following:
+- **Travis CI** provides better support for Open Source projects. Our code base in present in a Github Repository which deploys build on Amazon S3.
+- **Amazon AWS** cloud is a secure service that can help you to reduce costs of infrastructure such as servers, along with savings on the number of staff required to build and maintain the infrastructure.
+
 * We have created the **Laravel Portal** as a _develop branch_ under the [Spring 2017 - Laravel Portal](https://github.com/airavata-courses/spring17-laravel-portal)
 * The Continuous Integration and Continuous Deployment tools used are _Travis CI_ and _Amazon AWS_ respectively, to deploy the changes made to the system.
 * The develop branch has a .travis.yml provides build instructions with the S3 and CodeDeploy details and appspec.yml file provides the location of the before-install and install scripts. 
