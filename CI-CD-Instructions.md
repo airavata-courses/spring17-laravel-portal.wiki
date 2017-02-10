@@ -4,9 +4,29 @@ _We have configured Continuous Integration and Continuous Deployment in our proj
 
 **Continuous Deployment (CD)** is an extension of continuous integration, aiming at minimizing lead time, the time elapsed between development writing one new line of code and this new code being used by live users, in production.
 
-**CI/CD Steps:**
-***
+# Problem Statement: 
+We need to make the code easily deploy able by having a build and make it IDE and developer friendly.   
+    
+# Possible CI Solutions:  
 
+Feature | Options
+------- | -------
+Travis-CI | [Source](travis-ci.org)
+Jenkins | [Source](https://jenkins.io)
+
+# Possible CD Solutions: 
+
+Feature | Options
+------- | -------
+Amazon AWS | [Source](https://aws.amazon.com)
+
+# Solution Evaluations:  
+## Continuous Integration with Travis CI
+
+## Continuous Deployment with Amazon AWS
+
+  
+# Conclusion:  
 * We have created the **Laravel Portal** as a _develop branch_ under the [Spring 2017 - Laravel Portal](https://github.com/airavata-courses/spring17-laravel-portal)
 * The Continuous Integration and Continuous Deployment tools used are _Travis CI_ and _Amazon AWS_ respectively, to deploy the changes made to the system.
 * The develop branch has a .travis.yml provides build instructions with the S3 and CodeDeploy details and appspec.yml file provides the location of the before-install and install scripts. 
@@ -17,3 +37,7 @@ _We have configured Continuous Integration and Continuous Deployment in our proj
 * The three Laravel Portals will now run as containers on each of the spot instances from different regions.
 
 _Note - The installation scripts are self explanatory with comments._
+  
+# Associated Github issues   
+
+# Associated Discussions  
