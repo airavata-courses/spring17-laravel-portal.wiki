@@ -17,6 +17,38 @@ Distributed Cache | [Memcached](https://memcached.org/), [Redis](https://redis.i
 
 # Solution Evaluations:  
 ## Memcached
+Memcached is an in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of database calls, API calls, or page rendering. It is free & open source, high-performance, distributed memory object caching system, generic in nature, but intended for use in speeding up dynamic web applications by alleviating database load.
+
+For using the Memcached cache requires the Memcached PECL package is installed. For configuring memcached, edit ```app/config/cache.php``` and change the driver to ```memcached```. And for adding multiple memcached servers, use [Memcached::addServers()](http://php.net/manual/en/memcached.addserver.php) as the update then happens only once. This is an example code snippet - 
+
+```php
+<?php
+$m = new Memcached();
+
+/* Add 2 servers, so that the second one
+   is twice as likely to be selected. */
+$m->addServer('mem1.domain.com', 11211, 33);
+$m->addServer('mem2.domain.com', 11211, 67);
+?>
+```
+
+
+
+```Memcached Pros```
+- Low complexity
+- Simple to configure
+- Few command macros == simple to master
+- Atomic increment and decrement
+- Simple to cluster -- uses a hashing algorithm at the client to find keys in a cluster
+- Can withstand a member dying
+- Many years in production
+
+
+```Memcached Cons```
+- Doesn't do anything besides be an in-memory key/value store
+- Caches sharded by client do not scale across AWS zones
+- Unbalanced memcached clusters require a full system restart
+- Adding a member to the pool requires reconfiguring and rebooting the client
 
   
 ## Redis
@@ -38,3 +70,4 @@ Distributed Cache | [Memcached](https://memcached.org/), [Redis](https://redis.i
 # References
 - [laradock](https://github.com/laradock/laradock)
 - [laravel-dockerized](https://github.com/francescomalatesta/laravel-dockerized)
+- [eboraas/laravel](https://hub.docker.com/r/eboraas/laravel/)
