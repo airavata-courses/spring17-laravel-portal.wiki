@@ -77,6 +77,22 @@ A typical cluster of Redis servers has configuration like this -
 
 ],
 ```
+
+```Redis Pros```
+- Can store data in a variety of data structures: list, array, sets and sorted sets
+- Pipelining Multiple commands at once
+- Blocking reads -- will sit and wait until another process writes data to the cache
+- Mass insertion of data to prime a cache
+- Partitions data across multiple redis instances
+- Can back data to disk
+
+```Redis Cons```
+- Can be complex to configure -- requires consideration of data size to configure well
+- SENTINEL, the automated failover which promotes a slave to master, is perpetually on the redis unstable branch
+- Master-slave architecture means if the master wipes out, and SENTINEL doesn't work, the system is sad
+- May require Redis server administration for monitoring, partitioning and balancing
+
+
 ## Custom Cache Drivers
 
   
