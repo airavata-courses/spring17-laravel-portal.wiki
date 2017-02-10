@@ -5,11 +5,15 @@ Mayank Jaglan (mjaglan)
 # Problem Statement: 
 We need a way to provide single logical view (and state) for session and security management using caching for the web applications.
 
-# Possible Solutions:  
+# Possible Solutions:
+In order to maintain single state of app data and web session data the approach of utilizing distributed cache system is preferred. It is an extension of the traditional concept of cache used on a single machine. A distributed cache system may span multiple servers.
+
+For enabling this feature for [Laravel web app framework](https://laravel.com/), there are two out of the box solutions available, and there is also facility for adding your own custom cache driver - 
 
 Feature | Options
 ------- | -------
-Distributed Cache | [Memcached](https://memcached.org/), [Redis](https://redis.io/), [ElastiCache](https://aws.amazon.com/elasticache/)
+Distributed Cache | [Memcached](https://memcached.org/), [Redis](https://redis.io/), [Custom Cache Drivers](https://laravel.com/docs/5.4/cache#adding-custom-cache-drivers)
+[//]: # (Database Cache | [MySQL Cache Driver](http://laravel-recipes.com/recipes/38/setting-up-the-database-cache-driver))
 
 # Solution Evaluations:  
 ## Memcached
