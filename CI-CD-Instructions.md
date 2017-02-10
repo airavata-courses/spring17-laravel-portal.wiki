@@ -63,10 +63,20 @@ Travis: Supports build logs to place in Amazon S3.
 
 Jenkins: Easy to setup with build artifacts plugin.
 
-Since Apache Airavata is an Open Source project and we are deploying the builds on Amazon S3, Travis CI seems like a better option.
+Since Apache Airavata is an Open Source project and we are deploying the builds on Amazon S3 using repositories on Github, Travis CI seems like a better option.
 
 ## Continuous Deployment
+**Amazon AWS**:
+AWS provides a low-cost, scalable and highly reliable infrastructure platform in the cloud. AWS services include:
 
+- Simple Storage Service – This covers archiving of application programs and data and online backup. The service is low cost, high speed and scalable.
+- CloudDrive – This lets users utilize web connected devices to access and upload photos, music, documents and videos. They can also use their devices to stream music.
+- RedShift – The service is designed for analytic workloads connecting with business intelligence tools and standard SQL based clients. It is a data warehouse service that handles petabyte-scale data.
+- CloudSearch – is used for the integration of customized search capabilities and is a scalable search service.
+- Mechanical Turk – This lets developers incorporate human intelligence in remote procedure calls. It is an application program interface (API) that uses a human network to carry out tasks that computers are not suitable for.
+- Dynamo Database – is a NoSQL database which is fully managed and known for its scalability and low latencies.
+- ElastiCache – is protocol-compliant with Memcached, which alleviates database load by speeding up dynamic web applications. Memcached is an open source and high performing distributed memory object caching system. ElastiCache is a fully managed caching service.
+- Elastic Compute Cloud – can be used as an unlimited number of virtual machines and lets business subscribers run app programs.
   
 # Conclusion:  
 * We have created the **Laravel Portal** as a _develop branch_ under the [Spring 2017 - Laravel Portal](https://github.com/airavata-courses/spring17-laravel-portal)
