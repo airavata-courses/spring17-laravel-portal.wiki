@@ -1,6 +1,10 @@
+```
+Mayank Jaglan (mjaglan)
+```
+
 # Problem Statement: 
-We need a way a provide High Availability of the UI Portal through Load balancing and Service Discovery mechanism.  
-    
+We need a way a provide a single logical view (and state) of the cache for the web applications.
+
 # Possible Solutions:  
 
 Feature | Options
@@ -25,3 +29,5 @@ Distributed Cache | [Memcached](https://memcached.org/), [Redis](https://redis.i
 
 # Associated Discussions  
 [UI Portal - Load Balancing & High availability](https://lists.apache.org/thread.html/9920eb158bbcf8285472a1b86c689d3d0797d44cba9c3ec0021ad1b5@%3Cdev.airavata.apache.org%3E)
+
+
