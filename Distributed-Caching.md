@@ -107,7 +107,7 @@ The other way is using ```PhpRedis PHP extension via PECL``` and then configurin
 
 
 ## Custom Cache Drivers
-
+This feature defines a set of interfaces that are required to extend and implement for adding a driver interface, and registering a driver. Based on investigating the example of integrating MongoDB as cache DB, it is realised there is too much complexity in implementing custom drivers in order to achieve full benefits of custom caching system. As of now this does not look like worth the effort considering feature rich <TBD>
   
 # Conclusion:  
 
