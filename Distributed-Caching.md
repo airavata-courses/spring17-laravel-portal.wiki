@@ -28,6 +28,6 @@ Distributed Cache | [Memcached](https://memcached.org/), [Redis](https://redis.i
 - [Distributed Caching for Laravel portal](https://github.com/airavata-courses/spring17-laravel-portal/issues/5)
 
 # Associated Discussions  
-[UI Portal - Load Balancing & High availability](https://lists.apache.org/thread.html/9920eb158bbcf8285472a1b86c689d3d0797d44cba9c3ec0021ad1b5@%3Cdev.airavata.apache.org%3E)
+[Developer Mailing List: UI Portal - Load Balancing & High availability](https://lists.apache.org/thread.html/9920eb158bbcf8285472a1b86c689d3d0797d44cba9c3ec0021ad1b5@%3Cdev.airavata.apache.org%3E)
 
 
