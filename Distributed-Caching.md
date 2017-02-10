@@ -3,7 +3,7 @@ Mayank Jaglan (mjaglan)
 ```
 
 # Problem Statement: 
-We need a way a provide a single logical view (and state) of the cache for the web applications.
+We need a way to provide single logical view (and state) for session and security management using caching for the web applications.
 
 # Possible Solutions:  
 
