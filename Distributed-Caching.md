@@ -52,8 +52,31 @@ $m->addServer('mem2.domain.com', 11211, 67);
 
   
 ## Redis
+It is an open source, in-memory data structure store, used as a database, cache and message broker. It supports data structures such as strings, hashes, lists, sets, sorted sets with range queries, bitmaps, hyperloglogs and geospatial indexes with radius queries. Redis has built-in replication, Lua scripting, LRU eviction, transactions and different levels of on-disk persistence, and provides high availability via Redis Sentinel and automatic partitioning with Redis Cluster.
 
-  
+A typical cluster of Redis servers has configuration like this - 
+```php
+'redis' => [
+
+    'client' => 'predis',
+
+    'options' => [
+        'cluster' => 'redis',
+    ],
+
+    'clusters' => [
+        'default' => [
+            [
+                'host' => env('REDIS_HOST', 'localhost'),
+                'password' => env('REDIS_PASSWORD', null),
+                'port' => env('REDIS_PORT', 6379),
+                'database' => 0,
+            ],
+        ],
+    ],
+
+],
+```
 ## Custom Cache Drivers
 
   
