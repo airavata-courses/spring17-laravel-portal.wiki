@@ -21,9 +21,51 @@ Feature | Source
 Amazon AWS | [aws.amazon.com](https://aws.amazon.com)
 
 # Solution Evaluations:  
-## Continuous Integration with Travis CI
+## Continuous Integration
+Travis-ci and Jenkins, while both are tools for continuous integration are very different. Travis is a hosted service (free for open source) while you have to host, install and configure Jenkins.
 
-## Continuous Deployment with Amazon AWS
+Travis does not have jobs as in Jenkins. The commands to run to test the code are taken from a file named .travis.yml which sits along your project code. This makes it easy to have different test code per branch since each branch can have its own version of the .travis.yml file.
+
+Depending on where the code repository is hosted we can make the following choices:
+
+- in-house → Jenkins
+- Github.com → Travis-CI
+
+###Travis CI vs Jenkins:
+
+Setting up CI for a project:
+
+Travis: Very easy to setup with a Github account.
+- Login to Github 
+- Create web hook for Travis 
+- Login to Travis CI with Github credentials and sync the Github repository and enable Push and Pull requests.
+
+Jenkins: 
+- Create an Environment (Master Jenkins) 
+- Create web hooks 
+- Configurations on each job (takes time compare to Travis)
+
+Re-run the builds:
+
+Travis: Every push made on the Github repository triggers a build.
+
+Jenkins: Provide phrase text in PR/commit description like "reverify jenkins".
+
+Controlling environment:
+
+Travis: Travis provides hosted environment. It installs required softwares for every build is a time consuming process.
+
+Jenkins: It's a onetime setup. It installs all the required softwares in node/slave machine and perform all the tests on pre-installed environment.
+
+Build Logs:
+
+Travis: Supports build logs to place in Amazon S3.
+
+Jenkins: Easy to setup with build artifacts plugin.
+
+Since Apache Airavata is an Open Source project and we are deploying the builds on Amazon S3, Travis CI seems like a better option.
+
+## Continuous Deployment
 
   
 # Conclusion:  
