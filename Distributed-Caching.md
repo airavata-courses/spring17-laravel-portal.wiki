@@ -1,15 +1,27 @@
-A distributed cache is an extension of the traditional concept of cache used on a single machine. A distributed cache may span multiple servers. It is mainly used to store app data and web session data.
+# Problem Statement: 
+We need a way a provide High Availability of the UI Portal through Load balancing and Service Discovery mechanism.  
+    
+# Possible Solutions:  
 
-# Choice of System
-For laravel portal, the choice of [distributed cache](https://laravel.com/docs/5.0/cache) is between memcached and redis. The usage of caching is considered for small and static data (mostly only for read purpose). While redis is more versatile in usage, it is also a consideration for us - as part of comparative study.
+Feature | Options
+------- | -------
+Distributed Cache | [Memcached](https://memcached.org/), [Redis](https://redis.io/), [ElastiCache](https://aws.amazon.com/elasticache/)
 
-# Memcached
-Approach is to configure php5 driver with memcached. Writing php script to add `forever` existing cache variable in 
+# Solution Evaluations:  
+## Memcached
 
-```
-Route::get('/', function () {
-    return view('welcome');
-});
-```
+  
+## Redis
 
-and later reading it on the landing page. Re-attempting reading same variable when one instance is down.
+  
+## ElastiCache
+
+  
+# Conclusion:  
+
+  
+# Associated Github issues  
+- https://github.com/airavata-courses/spring17-laravel-portal/issues/5
+
+# Associated Discussions  
+[UI Portal - Load Balancing & High availability](https://lists.apache.org/thread.html/9920eb158bbcf8285472a1b86c689d3d0797d44cba9c3ec0021ad1b5@%3Cdev.airavata.apache.org%3E)
