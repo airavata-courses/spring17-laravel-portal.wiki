@@ -86,6 +86,7 @@ We are going ahead with the following:
 - **Travis CI** provides better support for Open Source projects. Our code base in present in a Github Repository which deploys build on Amazon S3.
 - **Amazon AWS** cloud is a secure service that can help you to reduce costs of infrastructure such as servers, along with savings on the number of staff required to build and maintain the infrastructure.
 
+Steps:
 * We have created the **Laravel Portal** as a _develop branch_ under the [Spring 2017 - Laravel Portal](https://github.com/airavata-courses/spring17-laravel-portal)
 * The Continuous Integration and Continuous Deployment tools used are _Travis CI_ and _Amazon AWS_ respectively, to deploy the changes made to the system.
 * The develop branch has a .travis.yml provides build instructions with the S3 and CodeDeploy details and appspec.yml file provides the location of the before-install and install scripts. 
