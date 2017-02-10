@@ -38,6 +38,14 @@ Amazon AWS | [aws.amazon.com](https://aws.amazon.com)
 
 _Note - The installation scripts are self explanatory with comments._
   
-# Associated Github issues   
+# Associated Github issues
+- [Adding script files #1](https://github.com/airavata-courses/spring17-laravel-portal/commit/e8867f2ac71e9ee12d3def70483507721e0da63a)
+- [Modifying directory structure on instance #1](https://github.com/airavata-courses/spring17-laravel-portal/commit/9c5b97f38fa28b2000455f6f1e1cb0380fcd5893)
+- [Adding Dockerfile #8](https://github.com/airavata-courses/spring17-laravel-portal/commit/a9cbb4259c042d21bf54d8c77501d84fb9779ea2)
+- [Modifying before-install file #1](https://github.com/airavata-courses/spring17-laravel-portal/commit/775bd432f4574ad772bda5a8abddbaf99219b21f)
+- [Changing PHP install steps #6](https://github.com/airavata-courses/spring17-laravel-portal/commit/f3aeaa7168ca8d4b3ef7bbf8280e0e853f80f4a3)
+- [Deploying three portals on one instance #6](https://github.com/airavata-courses/spring17-laravel-portal/commit/f9eb07679175a12b6a5103d5ce11db99b6bae80b)
+- [Adding comments in scripts #1](https://github.com/airavata-courses/spring17-laravel-portal/commit/8d88be133240e4858b88e0bc57d8432e8a22fcf1)
+- [Modifying Dockerfile and adding .dockerignore #8](https://github.com/airavata-courses/spring17-laravel-portal/commit/5710f809bf21ece524fd3722d5dc3ce8a896272a)
 
 # Associated Discussions  
