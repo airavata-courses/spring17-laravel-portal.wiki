@@ -9,23 +9,10 @@ Theme 1 concentrates on implementing _Load Balancing_ among multiple Laravel Por
 _Note: Image from [Source](http://courses.airavata.org/slides/CS649-Spring17-Projects-Overview.pdf)_
 
 **Some Objectives** ([see here](http://courses.airavata.org/projects.html))
-- Load balance a Laravel Portal.
-- Fail Over to other regions in Amazon.
-- Use distributed cache for session and security management.
-- Easily Deployable.
-- Have a Build and make it IDE and Developer friendly
-- Facilitate micro-feature releases
+- [Load balance a Laravel Portal] (https://github.com/airavata-courses/spring17-laravel-portal/wiki/Load-Balancing-&-Service-Discovery).
+- [Fail Over to other regions in Amazon] (https://github.com/airavata-courses/spring17-laravel-portal/wiki/Load-Balancing-&-Service-Discovery).
+- [Use distributed cache for session and security management](https://github.com/airavata-courses/spring17-laravel-portal/wiki/Distributed-Caching).
+- [Have a Build and make it IDE and Developer friendly](https://github.com/airavata-courses/spring17-laravel-portal/wiki/PHP-Framework---Laravel-Portal)
+- [Facilitate micro-feature releases](https://github.com/airavata-courses/spring17-laravel-portal/wiki/CI-CD-Instructions)
+- [Easily Deployable](https://github.com/airavata-courses/spring17-laravel-portal/wiki/CI-CD-Instructions).
 
-**How to update one common blog** ([see here] (http://courses.airavata.org/slides/CS649Spring2017-SubmittingProject1.pdf))
-
-Blog Section 1: <your: username> Report (under a username)
-
-Blog Section 2:	Point to a Wiki Entry for <Your> Code Submission
-
-Blog Section 3:	<your> Git Commits
-
-Blog Section 4:	<your> Discussions	on the Developer List
-
-Blog Section 5:	Airavata Jiras Created
-
-Blog Section 6:	Airavata Pull Requests
