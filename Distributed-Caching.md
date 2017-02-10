@@ -54,7 +54,7 @@ $m->addServer('mem2.domain.com', 11211, 67);
 ## Redis
 It is an open source, in-memory data structure store, used as a database, cache and message broker. It supports data structures such as strings, hashes, lists, sets, sorted sets with range queries, bitmaps, hyperloglogs and geospatial indexes with radius queries. Redis has built-in replication, Lua scripting, LRU eviction, transactions and different levels of on-disk persistence, and provides high availability via Redis Sentinel and automatic partitioning with Redis Cluster.
 
-A typical cluster of Redis servers has configuration like this - 
+For using Redis with Laravel, install the ```predis/predis package via Composer```. A typical cluster of Redis servers has configuration like this - 
 ```php
 'redis' => [
 
@@ -78,6 +78,18 @@ A typical cluster of Redis servers has configuration like this -
 ],
 ```
 
+
+The other way is using ```PhpRedis PHP extension via PECL``` and then configuring [Redis configuration](https://laravel.com/docs/5.4/redis) for your application in the ```config/database.php``` configuration file. Within this file, there is a redis array containing the Redis servers utilized by your application:
+```php
+'redis' => [
+
+    'client' => 'phpredis',
+
+    // Rest of Redis configuration...
+],
+```
+
+
 ```Redis Pros```
 - Can store data in a variety of data structures: list, array, sets and sorted sets
 - Pipelining Multiple commands at once
@@ -91,6 +103,7 @@ A typical cluster of Redis servers has configuration like this -
 - SENTINEL, the automated failover which promotes a slave to master, is perpetually on the redis unstable branch
 - Master-slave architecture means if the master wipes out, and SENTINEL doesn't work, the system is sad
 - May require Redis server administration for monitoring, partitioning and balancing
+
 
 
 ## Custom Cache Drivers
