@@ -107,10 +107,10 @@ The other way is using ```PhpRedis PHP extension via PECL``` and then configurin
 
 
 ## Custom Cache Drivers
-This feature defines a set of interfaces that are required to extend and implement for adding a driver interface, and registering a driver. Based on investigating the example of integrating MongoDB as cache DB, it is realised there is too much complexity in implementing custom drivers in order to achieve full benefits of custom caching system. As of now this does not look like worth the effort considering feature rich <TBD>
-  
-# Conclusion:  
+This feature defines a set of interfaces that are required to extend and implement for adding a driver interface, and registering a driver. We intend to try ElastiCache for this experiment. Based on investigating the example of integrating MongoDB as cache DB and an already available source (but having open issues) for integrating [ElastiCache for Laravel](https://github.com/atyagi/elasticache-laravel) as cache system, it is realised there is too much complexity in implementing custom drivers in order to achieve full benefits of custom caching system. As of now this does not look like worth the effort considering feature rich Redis system for large scale and high traffic web apps.
 
+# Conclusion
+We've tried integrating Laravel with Memcached and Redis because they are supported out of the box. We also investigated about integrating other type of cache system. It is realized Redis system is a better choice for large scale and high traffic web apps. Redis has wide selection of data structures to store desired data. This brings efficiency boost for specific application scenarios where you do not require to wrap and unwrap objects in cache. The cache management of redis uses data eviction policy to make space for new data by deleting old data from memory, in contrast to Memcached's policy of LRU replacement approach. There were other side benefits of using redis like - Memcached limits key names to 250 bytes and works with plain strings only, Redis allows key names and values to be as large as 512MB each, and they are binary safe. On the other side, if the web application is meant to be simple and requires quick implementation, using Memcached is not harm and works best for this situation considering the infrastructure cost and time investment.
   
 # Associated Github issues  
 - [Distributed Caching for Laravel portal](https://github.com/airavata-courses/spring17-laravel-portal/issues/5)
