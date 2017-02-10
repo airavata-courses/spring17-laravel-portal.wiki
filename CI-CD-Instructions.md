@@ -9,16 +9,16 @@ We need to make the code easily deploy able by having a build and make it IDE an
     
 # Possible CI Solutions:  
 
-Feature | Options
+Feature | Source
 ------- | -------
-Travis-CI | [Source](travis-ci.org)
-Jenkins | [Source](https://jenkins.io)
+Travis-CI | [travis-ci.org](https://travis-ci.org)
+Jenkins | [jenkins.io](https://jenkins.io)
 
 # Possible CD Solutions: 
 
-Feature | Options
+Feature | Source
 ------- | -------
-Amazon AWS | [Source](https://aws.amazon.com)
+Amazon AWS | [aws.amazon.com](https://aws.amazon.com)
 
 # Solution Evaluations:  
 ## Continuous Integration with Travis CI
