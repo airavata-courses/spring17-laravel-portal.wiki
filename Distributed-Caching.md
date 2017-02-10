@@ -123,3 +123,4 @@ The other way is using ```PhpRedis PHP extension via PECL``` and then configurin
 - [laradock](https://github.com/laradock/laradock)
 - [laravel-dockerized](https://github.com/francescomalatesta/laravel-dockerized)
 - [eboraas/laravel](https://hub.docker.com/r/eboraas/laravel/)
+[//]: # (Memcached VS Redis | http://www.bigdatalittlegeek.com/blog/2014/3/25/memcached-vs-redis)
