@@ -79,15 +79,18 @@ _Note: Image from [Source](http://www.bigdatalittlegeek.com/blog/2014/3/25/memca
 We've tried both Memcached and Redis. It is realized Redis system is a better choice for large scale and high traffic web apps. Redis has wide selection of data structures to store desired data. This brings efficiency boost for specific application scenarios where you do not require to wrap and unwrap objects in cache. It also provides in-built support for high availability, fail over, and persistance. There are other side benefits of using redis like - Redis allows key names and values to be as large as 512MB each as compared to Memcached's limits of 250 bytes. On the other side, if the web application is meant to be simple and requires quick implementation, using Memcached (with Repcached) is reasonable choice and works best for a situation where infrastructure cost and time investment is critical.
 
   
-# Associated Github issues  
+# Associated GitHub issue(s)
 - [Distributed Caching for Laravel portal](https://github.com/airavata-courses/spring17-laravel-portal/issues/5)
 
-# Associated Discussions  
+
+# Associated Discussion(s)
 [[#Spring17-Airavata-Courses] : Distributed Caching for Airavata Gateway](https://lists.apache.org/thread.html/626e788b239d12b20858297e495f4f64e2e00751890197544de9f3c6@%3Cdev.airavata.apache.org%3E)
 
 
-# References
+# References Used for Experiment(s)
 - [laradock](https://github.com/laradock/laradock)
 - [laravel-dockerized](https://github.com/francescomalatesta/laravel-dockerized)
 - [eboraas/laravel](https://hub.docker.com/r/eboraas/laravel/)
-[//]: # (Memcached VS Redis | http://www.bigdatalittlegeek.com/blog/2014/3/25/memcached-vs-redis)
+
+# Contributor(s)
+- Mayank Jaglan
