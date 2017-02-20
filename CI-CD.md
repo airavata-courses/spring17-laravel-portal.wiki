@@ -104,6 +104,8 @@ We are going ahead with the following:
 - **Amazon AWS** cloud is a secure service that can help you to reduce costs of infrastructure such as servers, along with savings on the number of staff required to build and maintain the infrastructure.
 - **Docker** provides a better support for a DevOps-centric workflow.
 
+In the future milestones, depending on the environment, there is scope to experiment with other options like Jenkins, Opensource, Kubernetes, etc.
+
 Steps:
 * We have created the **Laravel Portal** as a _develop branch_ under the [Spring 2017 - Laravel Portal](https://github.com/airavata-courses/spring17-laravel-portal)
 * The Continuous Integration and Continuous Deployment tools used are _Travis CI_ and _Amazon AWS_ respectively, to deploy the changes made to the system.
@@ -125,5 +127,3 @@ _Note - The installation scripts are self explanatory with comments._
 - [Deploying three portals on one instance #6](https://github.com/airavata-courses/spring17-laravel-portal/commit/f9eb07679175a12b6a5103d5ce11db99b6bae80b)
 - [Adding comments in scripts #1](https://github.com/airavata-courses/spring17-laravel-portal/commit/8d88be133240e4858b88e0bc57d8432e8a22fcf1)
 - [Modifying Dockerfile and adding .dockerignore #8](https://github.com/airavata-courses/spring17-laravel-portal/commit/5710f809bf21ece524fd3722d5dc3ce8a896272a)
-
-# Associated Discussions  
