@@ -1,5 +1,3 @@
-**Version Control** also known as revision control or source control, is the management of changes to documents, computer programs, large web sites, and other collections of information.
-
 **Continuous Integration (CI)** is a development practice that requires developers to integrate code into a shared repository several times a day. Each check-in is then verified by an automated build, allowing teams to detect problems early.
 
 **Continuous Deployment (CD)** is an extension of continuous integration, aiming at minimizing lead time, the time elapsed between development writing one new line of code and this new code being used by live users, in production.
@@ -10,12 +8,6 @@
 We need to make the code easily deploy-able by having a build and make it IDE and developer friendly.   
     
 # Possible Solutions:
-## Version Control
-
-Feature | Source
-------- | -------
-Git | [git-scm.com](https://git-scm.com)
-  
 ## CI Solutions
 
 Feature | Source
@@ -36,9 +28,6 @@ Feature | Source
 Docker | [docker.com](https://www.docker.com)
 
 # Solution Evaluations:  
-## Version Control
-
-
 ## Continuous Integration
 Travis-ci and Jenkins, while both are tools for continuous integration are very different. Travis is a hosted service (free for open source) while you have to host, install and configure Jenkins.
 
