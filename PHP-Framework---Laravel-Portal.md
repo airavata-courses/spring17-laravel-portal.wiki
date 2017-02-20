@@ -20,7 +20,7 @@ Laravel is an open source PHP web framework used for the development of web appl
   
 ## Django Framework
 Django is an open source, high-level Python Web framework that encourages rapid development and clean, pragmatic design.
-### Features of Djangi
+### Features of Django
 - Ridiculously fast: Django was designed to help developers take applications from concept to completion as quickly as possible.
 - Fully loaded: Django includes dozens of extras you can use to handle common Web development tasks. Django takes care of user authentication, content administration, site maps, RSS feeds, and many more tasks — right out of the box.
 - Reassuringly secure: Django takes security seriously and helps developers avoid many common security mistakes, such as SQL injection, cross-site scripting, cross-site request forgery and clickjacking. Its user authentication system provides a secure way to manage user accounts and passwords.
