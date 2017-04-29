@@ -36,8 +36,11 @@ _Note: Image from [Source](http://www.bigdatalittlegeek.com/blog/2014/3/25/memca
 - Works well will popular technologies, like PhP, C++. Python, JAVA based frameworks
 - Provides high availability when used with [repcached](http://repcached.lab.klab.org/)
 - Provides fault tolerant, fail-over cluster  when used with [repcached](http://repcached.lab.klab.org/)
+
 <br>
+
 ![](https://github.com/airavata-courses/spring17-laravel-portal/blob/wiki-resources/github.wiki/images/repcached.png)
+
 _Note: Image from [Source](https://sourceforge.net/p/repcached/discussion/749744/thread/b8d571aa/?limit=50)_
 
 ```Memcached Cons```
